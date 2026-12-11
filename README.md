@@ -1,9 +1,19 @@
 # OpsNation / infrastructure
 
-Governança pública da organização como código.
+Governança pública da organização do GitHub como código.
 
-IaC da organização. Estados Terraform, credenciais, planos sensíveis e configurações privadas devem permanecer fora deste repositório.
+[Organização](https://github.com/TheOpsNation) · [Jobs](https://github.com/TheOpsNation/jobs) · [Roadmaps](https://github.com/TheOpsNation/roadmaps) · [Labs](https://github.com/TheOpsNation/labs)
 
-## Status
+**Status: planejado.** Ainda não há código neste repositório.
 
-Em fundação. Funcionalidades ainda não implementadas.
+## O que está planejado
+
+Configurações da organização descritas em Terraform, abertas para revisão.
+
+## Regra
+
+Estados do Terraform, credenciais, planos sensíveis e configurações privadas ficam fora deste repositório.
+
+---
+
+**OpsNation** — One Nation. Endless Engineering.
